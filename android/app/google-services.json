@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1097751271634",
+    "project_id": "cashmi-t2301",
+    "storage_bucket": "cashmi-t2301.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1097751271634:android:ca8b94fa43d8eea54ff50b",
+        "android_client_info": {
+          "package_name": "com.thangmai.cashmi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBZVTtcUlYvdKiAC2jovo-k87_pA6Pk-AY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

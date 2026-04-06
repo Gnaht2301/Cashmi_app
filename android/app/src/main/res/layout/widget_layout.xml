@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  widget_layout.xml — Carbon Gold (Design J)
+  ✅ 100% RemoteViews-compatible
+  ❌ Không có <View> — dùng <TextView text=""> cho divider/separator
+  ❌ Không có <View> — dùng <ImageView> cho icon
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_bg"
+    android:padding="16dp">
+
+    <!-- ── HEADER: Gold badge icon + label + time ── -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="13dp">
+
+        <!-- Gold star icon box -->
+        <LinearLayout
+            android:layout_width="22dp"
+            android:layout_height="22dp"
+            android:background="@drawable/gold_star_bg"
+            android:gravity="center"
+            android:layout_marginEnd="7dp">
+
+            <ImageView
+                android:layout_width="11dp"
+                android:layout_height="11dp"
+                android:src="@drawable/ic_star_gold"
+                android:scaleType="fitXY"
+                android:contentDescription="@null"/>
+        </LinearLayout>
+
+        <!-- "Gold" label -->
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Cashmi"
+            android:textColor="#996600"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            android:fontFamily="sans-serif-medium"
+            android:letterSpacing="0.03"/>
+
+        <!-- Time -->
+        <TextView
+            android:id="@+id/updated"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="--:--"
+            android:textColor="#2A1800"
+            android:textSize="10sp"
+            android:fontFamily="sans-serif"/>
+    </LinearLayout>
+
+    <!-- ── BALANCE label ── -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="T&#7893;ng s&#7889; d&#432;"
+        android:textColor="#2A1800"
+        android:textSize="9sp"
+        android:letterSpacing="0.05"
+        android:fontFamily="sans-serif"
+        android:layout_marginBottom="3dp"/>
+
+    <!-- ── BALANCE value ── -->
+    <TextView
+        android:id="@+id/balance"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="&#8363;0"
+        android:textColor="#FFFFFF"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:fontFamily="sans-serif-medium"
+        android:singleLine="true"
+        android:ellipsize="end"
+        android:letterSpacing="-0.02"/>
+
+    <!--
+      ── GOLD ACCENT LINE ──
+      Đường kẻ vàng ngắn dưới balance — signature của Carbon Gold
+      Dùng TextView rỗng (không dùng <View>)
+    -->
+    <TextView
+        android:layout_width="28dp"
+        android:layout_height="2dp"
+        android:text=""
+        android:background="#FACC15"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="11dp"/>
+
+    <!-- ── DIVIDER full width ── -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:text=""
+        android:background="@drawable/widget_divider"
+        android:layout_marginBottom="11dp"/>
+
+    <!-- ── BOTTOM ROW ── -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="horizontal"
+        android:gravity="top">
+
+        <!-- Chi hôm nay -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Chi h&#244;m nay"
+                android:textColor="#2A1800"
+                android:textSize="9sp"
+                android:letterSpacing="0.03"
+                android:fontFamily="sans-serif"
+                android:layout_marginBottom="4dp"/>
+
+            <TextView
+                android:id="@+id/today"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="&#8363;0"
+                android:textColor="#FB7185"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:fontFamily="sans-serif-medium"
+                android:singleLine="true"/>
+        </LinearLayout>
+
+        <!-- Separator -->
+        <TextView
+            android:layout_width="1dp"
+            android:layout_height="30dp"
+            android:text=""
+            android:background="#0FFACC15"
+            android:layout_marginStart="10dp"
+            android:layout_marginEnd="10dp"
+            android:layout_marginTop="2dp"/>
+
+        <!-- Còn lại -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="C&#242;n l&#7841;i"
+                android:textColor="#2A1800"
+                android:textSize="9sp"
+                android:letterSpacing="0.03"
+                android:fontFamily="sans-serif"
+                android:layout_marginBottom="4dp"/>
+
+            <TextView
+                android:id="@+id/top"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="&#8212;"
+                android:textColor="#FACC15"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:fontFamily="sans-serif-medium"
+                android:singleLine="true"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- ── PROGRESS ROW ── -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginTop="10dp">
+
+        <ProgressBar
+            android:id="@+id/progress"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="0dp"
+            android:layout_height="3dp"
+            android:layout_weight="1"
+            android:max="100"
+            android:progress="0"
+            android:progressDrawable="@drawable/widget_progress"
+            android:layout_marginEnd="8dp"/>
+
+        <TextView
+            android:id="@+id/progress_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="0% &#273;&#227; d&#249;ng"
+            android:textColor="#2A1800"
+            android:textSize="9sp"
+            android:fontFamily="sans-serif"
+            android:singleLine="true"/>
+    </LinearLayout>
+
+</LinearLayout>
